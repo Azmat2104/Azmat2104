@@ -1,21 +1,80 @@
+# 👋 Hi, I'm Azmat Maniyar!
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Azmat2104&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Azmat2104&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Azmat2104&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+### 🚀 Aspiring Data Scientist | Python Developer | Machine Learning Enthusiast
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Azmat2104&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Azmat2104&limit=5&theme=dark&combine_all_yearly_contributions=true)
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Python+%7C+SQL+%7C+Machine+Learning;Building+Real+World+Projects;Turning+Data+Into+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Python+%7C+SQL+%7C+Machine+Learning;Building+Real+World+Projects;Turning+Data+Into+Insights)" />
 
 ---
-[![](https://komarev.com/ghpvc/?username=Azmat2104&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🙋‍♂️ About Me
+
+- 🎓 Interested in Data Science and Machine Learning.
+- 🐍 Working with Python and SQL.
+- 🤖 Building Machine Learning projects.
+- 📊 Interested in Data Analysis and Visualization.
+- 💡 Learning new technologies and improving my skills.
+- 🎯 Goal: Become a skilled Data Scientist.
+
+---
+
+## 🛠️ Tech Stack
+
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=python,mysql,git,github,vscode,sklearn](https://skillicons.dev/icons?i=python,mysql,git,github,vscode,sklearn)" /> \</p>
+
+**Core Skills:**
+
+- Python
+- SQL
+- Pandas & NumPy
+- Machine Learning
+- Streamlit
+- Data Analysis
+
+---
+
+## 🚀 Featured Projects
+
+### 🧠 NeuroScan AI – Brain Tumor Prediction Dashboard
+
+A Machine Learning web application for brain tumor prediction using Python, Scikit-learn and Streamlit.
+
+**Technologies:** Python | Machine Learning | Streamlit | Scikit-learn
+
+🔗 [View Project on GitHub](https://github.com/Azmat2104/streamlit-learningz)
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center"> \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Azmat2104&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Azmat2104\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Azmat2104&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Azmat2104\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=Azmat2104&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Azmat2104\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 📈 Contribution Activity
+
+\<p align="center"> \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Azmat2104&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Azmat2104\&theme=tokyo-night\&hide_border=true)" /> \</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<p align="center"> \<img src="[https://github-profile-trophy.vercel.app/?username=Azmat2104&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Azmat2104\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" /> \</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center"> \<a href="[https://github.com/Azmat2104](https://github.com/Azmat2104)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \</p>
+
+---
+
+\<p align="center">
+\### 💙 Thanks for visiting my profile!
+\*\*Keep Learning | Keep Building | Keep Growing 🚀\*\*
+\</p>
